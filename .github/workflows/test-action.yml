@@ -5,7 +5,8 @@ on:
 
 jobs:
   test_chart_releaser_install_action:
-    runs-on: ubuntu-latest
+    runs-on: linux-static-2core  # was: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       actions: none
       checks: none
@@ -36,7 +37,8 @@ jobs:
         fi
 
   test_chart_releaser_action:
-    runs-on: ubuntu-latest
+    runs-on: linux-static-2core  # was: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       actions: none
       checks: none
